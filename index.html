@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roadtripper</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="page">
+
+    <header class="page__header">
+      <h1 class="page__title">🗺 Roadtripper</h1>
+      <p class="page__subtitle">
+        Plan your road trip route across cities and waypoints. Stops are connected in order —
+        click any marker to see the location name.
+      </p>
+      <div class="route-decoration" id="route-decoration">
+        <div class="route-decoration__line"></div>
+        <div class="route-decoration__stops" id="route-decoration-stops"></div>
+      </div>
+      <div class="route-badge route-badge--hidden" id="route-badge">
+        <span id="route-badge-stops"></span>
+        <span class="route-badge__dot">·</span>
+        <span id="route-badge-miles"></span>
+      </div>
+    </header>
+
+    <div class="map-container" style="position: relative;">
+      <div id="loading" class="loading-overlay">
+        <div class="loading-overlay__spinner"></div>
+        <div class="loading-overlay__text">Geocoding stops…</div>
+      </div>
+      <div id="map"></div>
+    </div>
+
+    <footer class="page__footer">
+      <p>
+        Route data powered by <a href="https://www.openstreetmap.org" target="_blank" rel="noopener">OpenStreetMap</a>.
+        City coordinates resolved via <a href="https://nominatim.org" target="_blank" rel="noopener">Nominatim</a>.
+        Map tiles by <a href="https://carto.com/attributions" target="_blank" rel="noopener">CARTO</a>.
+        Map rendered with <a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a>.
+      </p>
+    </footer>
+
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
